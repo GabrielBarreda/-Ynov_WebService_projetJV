@@ -1,0 +1,27 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  apps/api: {}
+
+  apps/catalog-service: {}
+
+  apps/front: {}
+
+  apps/job-runner: {}
+
+  apps/library-service: {}
+
+  apps/review-service: {}
+
+  packages/eslint: {}
+
+  packages/schemas: {}
+
+  packages/tsconfig: {}

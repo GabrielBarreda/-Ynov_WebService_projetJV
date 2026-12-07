@@ -1,0 +1,18 @@
+# dépendances et builds
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# secrets : seul .env.example est commité
+.env
+.env.*
+!.env.example
+
+# divers
+*.log
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
