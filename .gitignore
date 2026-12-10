@@ -16,3 +16,12 @@ coverage/
 .idea/
 .vscode/*
 !.vscode/extensions.json
+
+# client Prisma généré
+generated/
+
+# skills d'agents IA installés automatiquement par la CLI Prisma
+.claude/
+.agents/
+.windsurf/
+skills-lock.json
