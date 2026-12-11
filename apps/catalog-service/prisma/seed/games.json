@@ -1,0 +1,5568 @@
+[
+ {
+  "id": 1020,
+  "slug": "grand-theft-auto-v",
+  "name": "Grand Theft Auto V",
+  "summary": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV. The game blends storytelling and gameplay in new ways as players repeatedly jump in and out of the lives of the game’s three lead characters, playing all sides of the game’s interwoven story.",
+  "coverImageId": "co2lbd",
+  "firstReleaseDate": 1379376000,
+  "totalRating": 88.84,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 10,
+    "slug": "racing",
+    "name": "Racing"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "271590"
+  ]
+ },
+ {
+  "id": 1942,
+  "slug": "the-witcher-3-wild-hunt",
+  "name": "The Witcher 3: Wild Hunt",
+  "summary": "The Witcher 3: Wild Hunt is an open-world action role-playing game developed by CD Projekt Red.\n\nSet in a dark fantasy world, the game follows Geralt of Rivia, a monster hunter searching for his adopted daughter, Ciri, while navigating political conflicts and supernatural threats. Gameplay features exploration, combat, character progression, and branching narratives shaped by player choices. Widely acclaimed for its writing, world-building, and depth, it is considered one of the most influential RPGs of its generation.",
+  "coverImageId": "coaarl",
+  "firstReleaseDate": 1431993600,
+  "totalRating": 92.75,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 508,
+    "slug": "switch-2",
+    "name": "Nintendo Switch 2",
+    "abbreviation": "Switch 2"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "292030"
+  ]
+ },
+ {
+  "id": 72,
+  "slug": "portal-2",
+  "name": "Portal 2",
+  "summary": "Sequel to the acclaimed Portal (2007), Portal 2 pits the protagonist of the original game, Chell, and her new robot friend, Wheatley, against more puzzles conceived by GLaDOS, an A.I. with the sole purpose of testing the Portal Gun's mechanics and taking revenge on Chell for the events of Portal. As a result of several interactions and revelations, Chell once again pushes to escape Aperture Science Labs.",
+  "coverImageId": "co1rs4",
+  "firstReleaseDate": 1303084800,
+  "totalRating": 91.89,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "620"
+  ]
+ },
+ {
+  "id": 472,
+  "slug": "the-elder-scrolls-v-skyrim",
+  "name": "The Elder Scrolls V: Skyrim",
+  "summary": "Skyrim reimagines and revolutionizes the open-world fantasy epic, bringing to life a complete virtual world open for you to explore any way you choose. Play any type of character you can imagine, and do whatever you want; the legendary freedom of choice, storytelling, and adventure of The Elder Scrolls is realized like never before.",
+  "coverImageId": "cocs1l",
+  "firstReleaseDate": 1320883200,
+  "totalRating": 83.79,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "72850"
+  ]
+ },
+ {
+  "id": 732,
+  "slug": "grand-theft-auto-san-andreas",
+  "name": "Grand Theft Auto: San Andreas",
+  "summary": "Returning after his mother's murder to the semi-fictional city of Los Santos (based on Los Angeles), Carl Johnson, a former gang banger, must take back the streets for his family and friends by gaining respect and once again gaining control over the streets. However, a story filled with crime, lies and corruption will lead him to trudge the entire state of San Andreas (based on California and Nevada) to rebuild his life.",
+  "coverImageId": "co2lb9",
+  "firstReleaseDate": 1098748800,
+  "totalRating": 91.61,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 10,
+    "slug": "racing",
+    "name": "Racing"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 11,
+    "slug": "xbox",
+    "name": "Xbox",
+    "abbreviation": "XBOX"
+   },
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 74,
+    "slug": "winphone",
+    "name": "Windows Phone",
+    "abbreviation": "Win Phone"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 8,
+    "slug": "ps2",
+    "name": "PlayStation 2",
+    "abbreviation": "PS2"
+   }
+  ],
+  "steamAppIds": [
+   "12120",
+   "12250"
+  ]
+ },
+ {
+  "id": 71,
+  "slug": "portal",
+  "name": "Portal",
+  "summary": "Waking up in a seemingly empty laboratory, the player is made to complete various physics-based puzzle challenges through numerous test chambers in order to test out the new Aperture Science Handheld Portal Device, without an explanation as to how, why or by whom.",
+  "coverImageId": "coay61",
+  "firstReleaseDate": 1191974400,
+  "totalRating": 83.2,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "400",
+   "52003"
+  ]
+ },
+ {
+  "id": 25076,
+  "slug": "red-dead-redemption-2",
+  "name": "Red Dead Redemption 2",
+  "summary": "Red Dead Redemption 2 is the epic tale of outlaw Arthur Morgan and the infamous Van der Linde gang, on the run across America at the dawn of the modern age.",
+  "coverImageId": "co1q1f",
+  "firstReleaseDate": 1540512000,
+  "totalRating": 93.69,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 170,
+    "slug": "stadia",
+    "name": "Google Stadia",
+    "abbreviation": "Stadia"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "1174180"
+  ]
+ },
+ {
+  "id": 19560,
+  "slug": "god-of-war--1",
+  "name": "God of War",
+  "summary": "God of War is the sequel to God of War III as well as a continuation of the canon God of War chronology. Unlike previous installments, this game focuses on Norse mythology and follows an older and more seasoned Kratos and his son Atreus in the years since the third game. It is in this harsh, unforgiving world that he must fight to survive… and teach his son to do the same.",
+  "coverImageId": "cobkt6",
+  "firstReleaseDate": 1524182400,
+  "totalRating": 94.05,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 25,
+    "slug": "hack-and-slash-beat-em-up",
+    "name": "Hack and slash/Beat 'em up"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   }
+  ],
+  "steamAppIds": [
+   "1593500"
+  ]
+ },
+ {
+  "id": 1009,
+  "slug": "the-last-of-us",
+  "name": "The Last of Us",
+  "summary": "The Last of Us is a third-person action-adventure game featuring a mix of exploration, stealth and combat. Players face both infected creatures and hostile human enemies while progressing through varied environments. The game includes a narrative-driven single-player campaign and a competitive online multiplayer mode called Factions. Trophy support is included, and additional downloadable content was made available separately.",
+  "coverImageId": "co1r7f",
+  "firstReleaseDate": 1371168000,
+  "totalRating": 92.2,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 233,
+  "slug": "half-life-2",
+  "name": "Half-Life 2",
+  "summary": "1998. HALF-LIFE sends a shock through the game industry with its combination of pounding action and continuous, immersive storytelling.\n\nNOW. By taking the suspense, challenge and visceral charge of the original, and adding startling new realism and responsiveness, Half-Life 2 opens the door to a world where the player's presence affects everything around them, from the physical environment to the behaviors even the emotions of both friends and enemies.",
+  "coverImageId": "co1nmw",
+  "firstReleaseDate": 1100563200,
+  "totalRating": 84.73,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 11,
+    "slug": "xbox",
+    "name": "Xbox",
+    "abbreviation": "XBOX"
+   },
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "220"
+  ]
+ },
+ {
+  "id": 127,
+  "slug": "assassin-s-creed-ii",
+  "name": "Assassin's Creed II",
+  "summary": "Discover an intriguing and epic story of power, revenge and conspiracy set during a pivotal moment in history: the Italian Renaissance.\nExperience the freedom and immersion of an all new open world and mission structure with settings such as the rooftops and canals of beautiful Venice. Your options in combat, assassination and escape are vast, with many new weapons, settings and gameplay elements.",
+  "coverImageId": "co1rcf",
+  "firstReleaseDate": 1258416000,
+  "totalRating": 88.48,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "33230"
+  ]
+ },
+ {
+  "id": 20,
+  "slug": "bioshock",
+  "name": "BioShock",
+  "summary": "BioShock is a horror-themed first-person shooter set in a steampunk underwater dystopia. The player is urged to turn everything into a weapon: biologically modifying their own body with Plasmids, hacking devices and systems, upgrading their weapons, crafting new ammo variants, and experimenting with different battle techniques are all possible. The game is described by the developers as a spiritual successor to their previous PC title System Shock 2. BioShock received high praise in critical reviews for its atmospheric audio and visual quality, absorbing and original plot and its unique gaming experience.",
+  "coverImageId": "co2mli",
+  "firstReleaseDate": 1187654400,
+  "totalRating": 89.65,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "7670"
+  ]
+ },
+ {
+  "id": 733,
+  "slug": "grand-theft-auto-vice-city",
+  "name": "Grand Theft Auto: Vice City",
+  "summary": "In the year 1986, Tommy Vercetti is heavily indebted to his mafia superiors after a drug deal gone awry, but his dreams of taking over Vice City (based on Miami) push him down a different path. Featuring a wide variety of vehicles and weapons, radio stations playing hit songs from the era and an intense atmosphere, GTA: Vice City is an open-world sandbox satire of '80's Miami.",
+  "coverImageId": "co2lbb",
+  "firstReleaseDate": 1035676800,
+  "totalRating": 90.65,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 10,
+    "slug": "racing",
+    "name": "Racing"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 33,
+    "slug": "arcade",
+    "name": "Arcade"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 11,
+    "slug": "xbox",
+    "name": "Xbox",
+    "abbreviation": "XBOX"
+   },
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 8,
+    "slug": "ps2",
+    "name": "PlayStation 2",
+    "abbreviation": "PS2"
+   }
+  ],
+  "steamAppIds": [
+   "12110"
+  ]
+ },
+ {
+  "id": 7346,
+  "slug": "the-legend-of-zelda-breath-of-the-wild",
+  "name": "The Legend of Zelda: Breath of the Wild",
+  "summary": "The Legend of Zelda: Breath of the Wild is the first 3D open-world game in the Zelda series. Link can travel anywhere and be equipped with weapons and armor found throughout the world to grant him various bonuses. Unlike many games in the series, Breath of the Wild does not impose a specific order in which quests or dungeons must be completed. While the game still has environmental obstacles such as weather effects, inhospitable lands, or powerful enemies, many of them can be overcome using the right method. A lot of critics ranked Breath of the Wild as one of the best video games of all time.",
+  "coverImageId": "co3p2d",
+  "firstReleaseDate": 1488499200,
+  "totalRating": 95.04,
+  "genres": [
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 231,
+  "slug": "half-life",
+  "name": "Half-Life",
+  "summary": "Half-Life is a 1998 first-person shooter (FPS) game developed by Valve Corporation and published by Sierra Studios for Windows. It was Valve's debut product and the first game in the Half-Life series. The player assumes the role of Gordon Freeman, a theoretical physicist who must escape from the Black Mesa Research Facility after it is overrun by aliens following a disastrous scientific experiment. Its gameplay consists of diverse combat, exploration and puzzles.",
+  "coverImageId": "coc2ea",
+  "firstReleaseDate": 911433600,
+  "totalRating": 84.22,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   }
+  ],
+  "steamAppIds": [
+   "70"
+  ]
+ },
+ {
+  "id": 74,
+  "slug": "mass-effect-2",
+  "name": "Mass Effect 2",
+  "summary": "Are you prepared to lose everything to save the galaxy? You'll need to be, Commander Shephard. It's time to bring together your greatest allies and recruit the galaxy's fighting elite to continue the resistance against the invading Reapers. So steel yourself, because this is an astronomical mission where sacrifices must be made. You'll face tougher choices and new, deadlier enemies. Arm yourself and prepare for an unforgettable intergalactic adventure.\n\nGame Features:\n\nShift the fight in your favour. Equip yourself with powerful new weapons almost instantly thanks to a new inventory system. Plus, an improved health regeneration system means you'll spend less time hunting for restorative items.\n\nMake every decision matter. Divisive crew members are just the tip of the iceberg, Commander, because you'll also be tasked with issues of intergalactic diplomacy. And time's a wastin' so don't be afraid to use new prompt-based actions that let you interrupt conversations, even if they could alter the fate of your crew...and the galaxy.\n\nForge new alliances, carefully. You'll fight alongside some of your most trustworthy crew members, but you'll also get the opportunity to recruit new talent. Just choose your new partners with care because the fate of the galaxy rests on your shoulders, Commander.",
+  "coverImageId": "co20ac",
+  "firstReleaseDate": 1264464000,
+  "totalRating": 93.4,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "2362420",
+   "24980"
+  ]
+ },
+ {
+  "id": 501,
+  "slug": "batman-arkham-city",
+  "name": "Batman: Arkham City",
+  "summary": "Batman: Arkham City builds upon the intense, atmospheric foundation of Batman: Arkham Asylum, sending players soaring into Arkham City, the new maximum security \"home\" for all of Gotham City's thugs, gangsters and insane criminal masterminds.\n\nSet inside the heavily fortified walls of a sprawling district in the heart of Gotham City, this highly anticipated sequel introduces a brand-new story that draws together a new all-star cast of classic characters and murderous villains from the Batman universe, as well as a vast range of new and enhanced gameplay features to deliver the ultimate experience as the Dark Knight.",
+  "coverImageId": "co1voh",
+  "firstReleaseDate": 1318896000,
+  "totalRating": 89.39,
+  "genres": [
+   {
+    "id": 25,
+    "slug": "hack-and-slash-beat-em-up",
+    "name": "Hack and slash/Beat 'em up"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 113,
+    "slug": "onlive",
+    "name": "OnLive Game System",
+    "abbreviation": "OnLive"
+   },
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "57400"
+  ]
+ },
+ {
+  "id": 538,
+  "slug": "bioshock-infinite",
+  "name": "BioShock Infinite",
+  "summary": "BioShock Infinite is the third game in the BioShock series. It is not a direct sequel/prequel to any of the previous BioShock games but takes place in an entirely different setting, although it shares similar features, gameplay and concepts with the previous games. BioShock Infinite features a range of environments that force the player to adapt, with different weapons and strategies for each situation. Interior spaces feature close combat with enemies, but unlike previous games set in Rapture, the setting of Infinite contains open spaces with emphasis on sniping and ranged combat against as many as fifteen enemies at once.",
+  "coverImageId": "co2n12",
+  "firstReleaseDate": 1364169600,
+  "totalRating": 89.43,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "8870"
+  ]
+ },
+ {
+  "id": 7331,
+  "slug": "uncharted-4-a-thief-s-end",
+  "name": "Uncharted 4: A Thief's End",
+  "summary": "Several years after his last adventure, retired fortune hunter, Nathan Drake, is forced back into the world of thieves. With the stakes much more personal, Drake embarks on a globe-trotting journey in pursuit of a historical conspiracy behind a fabled pirate treasure. His greatest adventure will test his physical limits, his resolve, and ultimately what he's willing to sacrifice to save the ones he loves.",
+  "coverImageId": "co1r7h",
+  "firstReleaseDate": 1462838400,
+  "totalRating": 91.83,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 500,
+  "slug": "batman-arkham-asylum",
+  "name": "Batman: Arkham Asylum",
+  "summary": "Batman: Arkham Asylum is an action-adventure game developed by Rocksteady Studios and published by Warner Bros. Interactive Entertainment. Released in 2009, it follows Batman as he battles the Joker, who seizes control of Arkham Asylum and frees its inmates. The game features stealth, combat, and detective elements, with players using Batman's gadgets and skills to subdue enemies and solve puzzles.\n\nSet in a dark, immersive version of Gotham, the story explores Batman’s psychological battle with his foes, including Harley Quinn, Bane, and Scarecrow. The game received critical acclaim for its gameplay, atmosphere, and storytelling, becoming a defining title in superhero video games.",
+  "coverImageId": "co1voj",
+  "firstReleaseDate": 1251158400,
+  "totalRating": 87.49,
+  "genres": [
+   {
+    "id": 25,
+    "slug": "hack-and-slash-beat-em-up",
+    "name": "Hack and slash/Beat 'em up"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 72,
+    "slug": "ouya",
+    "name": "Ouya",
+    "abbreviation": "Ouya"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "35010"
+  ]
+ },
+ {
+  "id": 434,
+  "slug": "red-dead-redemption",
+  "name": "Red Dead Redemption",
+  "summary": "A modern-day Western epic, Red Dead Redemption takes John Marston, a relic from the fast-closing time of the gunslinger, through an open world filled with wildlife, mini-games, and shootouts. Marston sets out to hunt down his old gang mates for the government, who have taken away his family. Along his journey, he meets many characters emblematic of the Wild West, heroism, and the new civilization.",
+  "coverImageId": "co2lcv",
+  "firstReleaseDate": 1274140800,
+  "totalRating": 90.43,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 73,
+  "slug": "mass-effect",
+  "name": "Mass Effect",
+  "summary": "Mass Effect is an action role-playing game set in the year 2183. The player takes the role of Commander Shepard, a customizable character who serves as Executive Officer aboard the SSV Normandy. After a routine mission goes wrong, Shepard assembles a squad and pursues a threat that escalates into a galaxy-wide conflict. The game features real-time squad-based combat where players choose companions and tactics suited to different enemy types, from biotic-wielding opponents to heavily armored machines.\n\nThe game spans a large science fiction universe, with explorable locations ranging from the Citadel space station to alien homeworlds and remote outposts. Player decisions affect mission outcomes, crew relationships, and the overarching narrative across the trilogy.",
+  "coverImageId": "co1x7o",
+  "firstReleaseDate": 1195516800,
+  "totalRating": 87.33,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "17460"
+  ]
+ },
+ {
+  "id": 11156,
+  "slug": "horizon-zero-dawn",
+  "name": "Horizon Zero Dawn",
+  "summary": "Welcome to a vibrant world rich with the beauty of nature – but inhabited by awe-inspiring, highly advanced machines. As a young machine hunter named Aloy, you must unravel the mysteries of this world and find your own destiny.",
+  "coverImageId": "co2una",
+  "firstReleaseDate": 1488240000,
+  "totalRating": 88.06,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 16,
+  "slug": "fallout-new-vegas",
+  "name": "Fallout: New Vegas",
+  "summary": "In this first-person Western RPG, the player takes on the role of Courier 6, barely surviving after being robbed of their cargo, shot and put into a shallow grave by a New Vegas mob boss. The Courier sets out to track down their robbers and retrieve their cargo, and winds up getting tangled in the complex ideological and socioeconomic web of the many factions and settlements of post-nuclear Nevada.",
+  "coverImageId": "co1u60",
+  "firstReleaseDate": 1287446400,
+  "totalRating": 84.52,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "22380",
+   "22490"
+  ]
+ },
+ {
+  "id": 1164,
+  "slug": "tomb-raider--2",
+  "name": "Tomb Raider",
+  "summary": "Tomb Raider explores the intense and gritty origin story of Lara Croft and her ascent from a young woman to a hardened survivor. Armed only with raw instincts and the ability to push beyond the limits of human endurance, Lara must fight to unravel the dark history of a forgotten island to escape its relentless hold.",
+  "coverImageId": "co1rbu",
+  "firstReleaseDate": 1362441600,
+  "totalRating": 83.09,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "203160"
+  ]
+ },
+ {
+  "id": 119133,
+  "slug": "elden-ring",
+  "name": "Elden Ring",
+  "summary": "Elden Ring is an action RPG developed by FromSoftware and published by Bandai Namco Entertainment, released in February 2022. Directed by Hidetaka Miyazaki, with world-building contributions from novelist George R. R. Martin, the game features an expansive open world called the Lands Between. Players assume the role of a customisable character known as the Tarnished, who must explore this world, battle formidable enemies, and seek to restore the Elden Ring to become the Elden Lord.\n\nThe game builds on the challenging gameplay mechanics familiar from the Dark Souls series but introduces a more open-ended structure with vast exploration, dynamic weather, and a day-night cycle. It offers deep lore, complex characters, and an interconnected world filled with secrets, dungeons, and powerful bosses.",
+  "coverImageId": "co4jni",
+  "firstReleaseDate": 1645747200,
+  "totalRating": 95.17,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 508,
+    "slug": "switch-2",
+    "name": "Nintendo Switch 2",
+    "abbreviation": "Switch 2"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "1245620"
+  ]
+ },
+ {
+  "id": 14593,
+  "slug": "hollow-knight",
+  "name": "Hollow Knight",
+  "summary": "A 2D metroidvania with an emphasis on close combat and exploration in which the player enters the once-prosperous now-bleak insect kingdom of Hallownest, travels through its various districts, meets friendly inhabitants, fights hostile ones and uncovers the kingdom's history while improving their combat abilities and movement arsenal by fighting bosses and accessing out-of-the-way areas.",
+  "coverImageId": "cobfzp",
+  "firstReleaseDate": 1487894400,
+  "totalRating": 91.52,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 508,
+    "slug": "switch-2",
+    "name": "Nintendo Switch 2",
+    "abbreviation": "Switch 2"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "367520"
+  ]
+ },
+ {
+  "id": 529,
+  "slug": "far-cry-3",
+  "name": "Far Cry 3",
+  "summary": "Explore an island playground as stunningly beautiful as it is diverse – from mountain ranges to swampy grasslands and white sandy beaches. Fight your way through the island’s towns, temples, river ports and more.\n\nEncounter a diverse and realistic cast of characters, including one of Far Cry’s most notorious villains: Vaas Montenegro. Dive into this deep and enriching story where morals are questionable and hope is all but abandoned.",
+  "coverImageId": "co1vpd",
+  "firstReleaseDate": 1354060800,
+  "totalRating": 86.48,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "220240"
+  ]
+ },
+ {
+  "id": 565,
+  "slug": "uncharted-2-among-thieves",
+  "name": "Uncharted 2: Among Thieves",
+  "summary": "In the sequel to Drake's Fortune, Nathan Drake comes across a map that showcases the location of Marco Polo's missing ships. It takes him on a journey to find the infamous Cintamani Stone, and uncover the truth behind it.",
+  "coverImageId": "co1tnb",
+  "firstReleaseDate": 1255392000,
+  "totalRating": 92.01,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 19565,
+  "slug": "marvels-spider-man",
+  "name": "Marvel's Spider-Man",
+  "summary": "Starring the world’s most iconic Super Hero, Spider-Man features the acrobatic abilities, improvisation and web-slinging that the wall-crawler is famous for, while also introducing elements never-before-seen in a Spider-Man game. From traversing with parkour and utilizing the environment, to new combat and blockbuster set pieces, it’s Spider-Man unlike any you’ve played before.",
+  "coverImageId": "co1r77",
+  "firstReleaseDate": 1536278400,
+  "totalRating": 88.39,
+  "genres": [
+   {
+    "id": 25,
+    "slug": "hack-and-slash-beat-em-up",
+    "name": "Hack and slash/Beat 'em up"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 1029,
+  "slug": "the-legend-of-zelda-ocarina-of-time",
+  "name": "The Legend of Zelda: Ocarina of Time",
+  "summary": "The Legend of Zelda: Ocarina of Time is the fifth main installment of The Legend of Zelda series and the first to be released for the Nintendo 64. It was one of the most highly anticipated games of its age, and is listed among the greatest video games ever created by numerous websites and magazines. The gameplay of Ocarina of Time was revolutionary for its time, it has arguably made more of an impact on later games in the series than any of its predecessors even though they had the same cores of exploration, dungeons, puzzles and item usage. Among the gameplay mechanics, one of the most noteworthy is the time-traveling system. The game begins with the player controlling the child Link, but later on an adult Link becomes a playable character as well and each of them has certain unique abilities. Ocarina of Time also introduces the use of music to solve puzzles: as new songs are learned, they can be used to solve puzzles, gain access to new areas and warp to different locations. Dungeon exploration is somewhat more puzzle-oriented than in earlier games but they are not too complex.",
+  "coverImageId": "co3nnx",
+  "firstReleaseDate": 911606400,
+  "totalRating": 91.66,
+  "genres": [
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 5,
+    "slug": "wii",
+    "name": "Wii",
+    "abbreviation": "Wii"
+   },
+   {
+    "id": 4,
+    "slug": "n64",
+    "name": "Nintendo 64",
+    "abbreviation": "N64"
+   },
+   {
+    "id": 416,
+    "slug": "64dd",
+    "name": "64DD",
+    "abbreviation": "64DD"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 121,
+  "slug": "minecraft-java-edition",
+  "name": "Minecraft: Java Edition",
+  "summary": "Minecraft focuses on allowing the player to explore, interact with, and modify a dynamically generated map made of one-cubic-meter-sized blocks. In addition to blocks, the environment features plants, mobs, and items. Some activities in the game include mining for ore, fighting hostile mobs, and crafting new blocks and tools by gathering various resources found in the game. The game's open-ended model allows players to create structures, creations, and artwork on various multiplayer servers or their single-player maps. Other features include redstone circuits for logic computations and remote actions, minecarts and tracks, and a mysterious underworld called the Nether. A designated but completely optional goal of the game is to travel to a dimension called the End, and defeat the ender dragon.",
+  "coverImageId": "coa77e",
+  "firstReleaseDate": 1321574400,
+  "totalRating": 84.78,
+  "genres": [
+   {
+    "id": 13,
+    "slug": "simulator",
+    "name": "Simulator"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 1074,
+  "slug": "super-mario-64",
+  "name": "Super Mario 64",
+  "summary": "Mario is super in a whole new way! Combining the finest 3-D graphics ever developed for a video game and an explosive soundtrack, Super Mario 64 becomes a new standard for video games. It's packed with bruising battles, daunting obstacle courses, and underwater adventures. Retrieve the Power Stars from their hidden locations and confront your arch-nemesis— Bowser, King of the Koopas!\n\n• Run freely in a grassy meadow, tip-toe through a gloomy dungeon, climb to the top of a mountain, or take a swim in the moat!\n• Leap headfirst into a watery painting and soon you'll be searching for the surface in an underwater realm!\n• On-the-fly, 3-D rendered gameplay delivers the action of ruthless enemy attacks from every angle!\n• Find the Caps that give Mario super powers and ponder the mysteries of the pyramid; you can even race Koopas for fabulous prizes!\n• With the Nintendo 64 Controller and its analog\nControl Stick, Mario can crawl, kick down obstacles, swim, do reverse flips, and even stick the landing on his backwards somersault!\n• Saved game information is stored for up to four players in memory.",
+  "coverImageId": "co721v",
+  "firstReleaseDate": 835488000,
+  "totalRating": 88.77,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 5,
+    "slug": "wii",
+    "name": "Wii",
+    "abbreviation": "Wii"
+   },
+   {
+    "id": 4,
+    "slug": "n64",
+    "name": "Nintendo 64",
+    "abbreviation": "N64"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 1070,
+  "slug": "super-mario-world",
+  "name": "Super Mario World",
+  "summary": "A 2D platformer and first entry on the SNES in the Super Mario franchise, Super Mario World follows Mario as he attempts to defeat Bowser's underlings and rescue Princess Peach from his clutches. The game features a save system, a less linear world map, an expanded movement arsenal and numerous new items for Mario, alongside new approaches to level design and art direction.",
+  "coverImageId": "co8lo8",
+  "firstReleaseDate": 659145600,
+  "totalRating": 95.84,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 52,
+    "slug": "arcade",
+    "name": "Arcade",
+    "abbreviation": "Arcade"
+   },
+   {
+    "id": 19,
+    "slug": "snes",
+    "name": "Super Nintendo Entertainment System",
+    "abbreviation": "SNES"
+   },
+   {
+    "id": 5,
+    "slug": "wii",
+    "name": "Wii",
+    "abbreviation": "Wii"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   },
+   {
+    "id": 137,
+    "slug": "new-3ds",
+    "name": "New Nintendo 3DS",
+    "abbreviation": "New 3DS"
+   },
+   {
+    "id": 58,
+    "slug": "sfam",
+    "name": "Super Famicom",
+    "abbreviation": "SFAM"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 11133,
+  "slug": "dark-souls-iii",
+  "name": "Dark Souls III",
+  "summary": "Dark Souls III is an action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. Released in March 2016, it is the fourth entry in the Souls series and the final instalment in the Dark Souls trilogy. Set in the decaying kingdom of Lothric, players take on the role of the \"Ashen One,\" an undead warrior tasked with rekindling the First Flame to prevent the world from falling into darkness.\n\nThe game features challenging combat, intricate level design, and a deep, lore-rich narrative.",
+  "coverImageId": "cob9ed",
+  "firstReleaseDate": 1458777600,
+  "totalRating": 86.61,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "374320"
+  ]
+ },
+ {
+  "id": 7351,
+  "slug": "doom--2",
+  "name": "Doom",
+  "summary": "Developed by id software, the studio that pioneered the first-person shooter genre and created multiplayer Deathmatch, Doom returns as a brutally fun and challenging modern-day shooter experience. Relentless demons, impossibly destructive guns, and fast, fluid movement provide the foundation for intense, first-person combat – whether you’re obliterating demon hordes through the depths of Hell in the single-player campaign, or competing against your friends in numerous multiplayer modes. Expand your gameplay experience using Doom SnapMap game editor to easily create, play, and share your content with the world.",
+  "coverImageId": "co1nc7",
+  "firstReleaseDate": 1463011200,
+  "totalRating": 86.07,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "379720",
+   "430910"
+  ]
+ },
+ {
+  "id": 731,
+  "slug": "grand-theft-auto-iv",
+  "name": "Grand Theft Auto IV",
+  "summary": "Grand Theft Auto IV is an action-adventure video game developed by Rockstar North and published by Rockstar Games. It is the eleventh title in the Grand Theft Auto series, and the first main entry since 2004's Grand Theft Auto: San Andreas.\n\nThe game is played from a third-person perspective and its world is navigated on-foot or by vehicle. Throughout the single-player mode, players play as Niko Bellic. An online multiplayer mode is included with the game, allowing up to 32 players to engage in both co-operative and competitive gameplay in a recreation of the single-player setting.\n\nTwo expansion packs were later released for the game, The Lost and Damned and The Ballad of Gay Tony, which both feature new plots that are interconnected with the main Grand Theft Auto IV storyline, and follow new protagonists.",
+  "coverImageId": "co2lbv",
+  "firstReleaseDate": 1209427200,
+  "totalRating": 85.79,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 10,
+    "slug": "racing",
+    "name": "Racing"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "12210"
+  ]
+ },
+ {
+  "id": 533,
+  "slug": "dishonored",
+  "name": "Dishonored",
+  "summary": "Dishonored is an immersive first-person action game that casts you as a supernatural assassin driven by revenge. With Dishonored’s flexible combat system, creatively eliminate your targets as you combine the supernatural abilities, weapons and unusual gadgets at your disposal. Pursue your enemies under the cover of darkness or ruthlessly attack them head on with weapons drawn. The outcome of each mission plays out based on the choices you make.",
+  "coverImageId": "coabgu",
+  "firstReleaseDate": 1349740800,
+  "totalRating": 84.83,
+  "genres": [
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "205100",
+   "217980"
+  ]
+ },
+ {
+  "id": 26758,
+  "slug": "super-mario-odyssey",
+  "name": "Super Mario Odyssey",
+  "summary": "Explore incredible places far from the Mushroom Kingdom as you join Mario and his new ally Cappy on a massive, globe-trotting 3D adventure. Use amazing new abilities, like the power to capture and control objects, animals, and enemies to collect Power Moons so you can power up the Odyssey airship and save Princess Peach from Bowser’s wedding plans!",
+  "coverImageId": "co1mxf",
+  "firstReleaseDate": 1509062400,
+  "totalRating": 92.77,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 508,
+    "slug": "switch-2",
+    "name": "Nintendo Switch 2",
+    "abbreviation": "Switch 2"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 12517,
+  "slug": "undertale",
+  "name": "Undertale",
+  "summary": "A small child falls into the Underground, where monsters have long been banished by humans and are hunting every human that they find. The player controls the child as they try to make it back to the Surface through hostile environments, all the while engaging with a turn-based combat system with puzzle-solving and bullet hell elements, as well as other unconventional game mechanics.",
+  "coverImageId": "cob1t2",
+  "firstReleaseDate": 1442275200,
+  "totalRating": 91.15,
+  "genres": [
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 46,
+    "slug": "psvita",
+    "name": "PlayStation Vita",
+    "abbreviation": "Vita"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "391540"
+  ]
+ },
+ {
+  "id": 7334,
+  "slug": "bloodborne",
+  "name": "Bloodborne",
+  "summary": "An action RPG in which the player embodies a Hunter who, after being transfused with the mysterious blood local to the city of Yharnam, sets off into a \"night of the Hunt\", an extended night in which Hunters may phase in and out of dream and reality in order to thin the outbreak of abominable beasts that plague the land and, for the more resilient and insightful Hunters, uncover the answers to the Hunt's many mysteries.",
+  "coverImageId": "cob99l",
+  "firstReleaseDate": 1427155200,
+  "totalRating": 91.22,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 7599,
+  "slug": "life-is-strange",
+  "name": "Life Is Strange",
+  "summary": "Life Is Strange is a five part episodic game that sets out to revolutionize story based choice and consequence games by allowing the player to rewind time and affect the past, present and future.",
+  "coverImageId": "co1r8e",
+  "firstReleaseDate": 1422489600,
+  "totalRating": 80.91,
+  "genres": [
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "319630"
+  ]
+ },
+ {
+  "id": 1011,
+  "slug": "borderlands-2",
+  "name": "Borderlands 2",
+  "summary": "A new era of shoot and loot is about to begin. Play as one of four new vault hunters facing off against a massive new world of creatures, psychos and the evil mastermind, Handsome Jack. Make new friends, arm them with a bazillion weapons and fight alongside them in 4 player co-op on a relentless quest for revenge and redemption across the undiscovered and unpredictable living planet.",
+  "coverImageId": "co9ba3",
+  "firstReleaseDate": 1347926400,
+  "totalRating": 82.17,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 46,
+    "slug": "psvita",
+    "name": "PlayStation Vita",
+    "abbreviation": "Vita"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "379880",
+   "49520"
+  ]
+ },
+ {
+  "id": 75,
+  "slug": "mass-effect-3",
+  "name": "Mass Effect 3",
+  "summary": "Mass Effect 3 is an action role-playing game in which Commander Shepard leads a final campaign against the Reapers, a machine race that has invaded Earth and is conquering civilizations across the galaxy. Players recruit squad members from various species and classes, forge alliances, and make choices that determine which characters survive. Combat features squad-based tactics with combinable biotic and tech powers, blind fire, and enhanced melee attacks.\n\nThe game includes a cooperative multiplayer mode where up to four players fight waves of enemies to liberate conflict zones. Progress in multiplayer contributes to war preparedness in the single-player campaign. New and returning squad members join Shepard's team, including soldier James Vega and EDI, an AI in a physical body.",
+  "coverImageId": "co1x7q",
+  "firstReleaseDate": 1330992000,
+  "totalRating": 88.02,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 15,
+    "slug": "strategy",
+    "name": "Strategy"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "1238020"
+  ]
+ },
+ {
+  "id": 623,
+  "slug": "call-of-duty-4-modern-warfare",
+  "name": "Call of Duty 4: Modern Warfare",
+  "summary": "Call of Duty 4: Modern Warfare differs from previous installments of the Call of Duty series. Previous Call of Duty games have a distinct three country-specific campaign style, while Call of Duty 4 has a more film-like plot with interlaced story lines from the perspectives of Sgt. Paul Jackson of the Marines 1st Force Recon and Sgt. 'Soap' MacTavish of the British 22nd SAS Regiment.",
+  "coverImageId": "co1wko",
+  "firstReleaseDate": 1194220800,
+  "totalRating": 86.05,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 13,
+    "slug": "simulator",
+    "name": "Simulator"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "7940"
+  ]
+ },
+ {
+  "id": 26192,
+  "slug": "the-last-of-us-part-ii",
+  "name": "The Last of Us Part II",
+  "summary": "The Last of Us Part II is an action-adventure game set five years after the events of The Last of Us. The player traverses post-apocalyptic environments such as buildings and forests to advance the story. They can use firearms, improvised weapons, and stealth to defend against hostile humans and cannibalistic creatures infected by a mutated strain of the Cordyceps fungus. The game intermittently switches control between Ellie and Abby, and also briefly Joel in the opening sequence. The nimble nature of the player character introduces platforming elements, allowing the player to jump and climb to traverse environments and gain advantages during combat.",
+  "coverImageId": "co5ziw",
+  "firstReleaseDate": 1592524800,
+  "totalRating": 92.79,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 17000,
+  "slug": "stardew-valley",
+  "name": "Stardew Valley",
+  "summary": "Stardew Valley is an open-ended country-life RPG! You’ve inherited your grandfather’s old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home? It won’t be easy. Ever since Joja Corporation came to town, the old ways of life have all but disappeared. The community center, once the town’s most vibrant hub of activity, now lies in shambles. But the valley seems full of opportunity. With a little dedication, you might just be the one to restore Stardew Valley to greatness!",
+  "coverImageId": "coa93h",
+  "firstReleaseDate": 1456444800,
+  "totalRating": 88.25,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 13,
+    "slug": "simulator",
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "slug": "strategy",
+    "name": "Strategy"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 508,
+    "slug": "switch-2",
+    "name": "Nintendo Switch 2",
+    "abbreviation": "Switch 2"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   },
+   {
+    "id": 46,
+    "slug": "psvita",
+    "name": "PlayStation Vita",
+    "abbreviation": "Vita"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "413150"
+  ]
+ },
+ {
+  "id": 1970,
+  "slug": "assassins-creed-iv-black-flag",
+  "name": "Assassin's Creed IV Black Flag",
+  "summary": "Assassin’s Creed IV Black Flag begins in 1715, when pirates established a lawless republic in the Caribbean and ruled the land and seas. These outlaws paralyzed navies, halted international trade, and plundered vast fortunes. They threatened the power structures that ruled Europe, inspired the imaginations of millions, and left a legacy that still endures.",
+  "coverImageId": "co4qfn",
+  "firstReleaseDate": 1383004800,
+  "totalRating": 83.91,
+  "genres": [
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 170,
+    "slug": "stadia",
+    "name": "Google Stadia",
+    "abbreviation": "Stadia"
+   },
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "242050"
+  ]
+ },
+ {
+  "id": 113112,
+  "slug": "hades--1",
+  "name": "Hades",
+  "summary": "A rogue-lite hack and slash dungeon crawler in which Zagreus, son of Hades the Greek god of the dead, attempts to escape his home and his oppressive father by fighting the souls of the dead through the various layers of the ever-shifting underworld, while getting to know and forging relationships with its inhabitants.",
+  "coverImageId": "cob9kr",
+  "firstReleaseDate": 1600300800,
+  "totalRating": 91.48,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 25,
+    "slug": "hack-and-slash-beat-em-up",
+    "name": "Hack and slash/Beat 'em up"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "1145360"
+  ]
+ },
+ {
+  "id": 18,
+  "slug": "max-payne",
+  "name": "Max Payne",
+  "summary": "Max Payne is a man with nothing to lose in the violent, cold urban night. A fugitive undercover cop framed for murder, hunted by cops and the mob, Max is a man with his back against the wall, fighting a battle he cannot hope to win. Max Payne is a relentless story-driven game about a man on the edge, fighting to clear his name while struggling to uncover the truth about his slain family amongst a myriad of plot-twists and twisted thugs in the gritty bowels of New York during the century's worst blizzard.\n\nThe groundbreaking original cinematic action-shooter, Max Payne introduced the concept of Bullet Time in videogames. Through its stylish slow-motion gunplay combined with a dark and twisted story, Max Payne redefined the action-shooter genre.",
+  "coverImageId": "co3wb2",
+  "firstReleaseDate": 995846400,
+  "totalRating": 79.7,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 11,
+    "slug": "xbox",
+    "name": "Xbox",
+    "abbreviation": "XBOX"
+   },
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 8,
+    "slug": "ps2",
+    "name": "PlayStation 2",
+    "abbreviation": "PS2"
+   }
+  ],
+  "steamAppIds": [
+   "12140"
+  ]
+ },
+ {
+  "id": 128,
+  "slug": "assassin-s-creed",
+  "name": "Assassin's Creed",
+  "summary": "Assassin's Creed is a non-linear action-adventure video game, during which the player controls a 12th-century Levantine Assassin named Altaïr Ibn-La'Ahad during the Third Crusade, whose life is experienced through the Animus by his 21st century descendant, Desmond Miles.",
+  "coverImageId": "co1rrw",
+  "firstReleaseDate": 1194912000,
+  "totalRating": 77.07,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 15,
+  "slug": "fallout-3",
+  "name": "Fallout 3",
+  "summary": "Fallout 3 from the creators of the award-winning Oblivion, featuring one of the most realized game worlds ever created. Create any kind of character you want and explore the open wastes of post-apocalyptic Washington D.C. Every minute is a fight for survival as you encounter Super Mutants, Ghouls, Raiders and other dangers of the Wasteland. Prepare for the future.\n\nThe third game in the Fallout series, Fallout 3 is a singleplayer action role-playing game (RPG) set in a post-apocalyptic Washington DC. Combining the horrific insanity of the Cold War era theory of mutually assured destruction gone terribly wrong, with the kitschy naivety of American 1950s nuclear propaganda, Fallout 3 will satisfy both players familiar with the popular first two games in its series as well as those coming to the franchise for the first time.",
+  "coverImageId": "co1ycw",
+  "firstReleaseDate": 1225152000,
+  "totalRating": 86.21,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "22300"
+  ]
+ },
+ {
+  "id": 9630,
+  "slug": "fallout-4",
+  "name": "Fallout 4",
+  "summary": "Bethesda Game Studios welcome you to the world of Fallout 4, their most ambitious game ever, and the next generation of open-world gaming. As the sole survivor of Vault 111, you enter a world destroyed by nuclear war. Every second is a fight for survival, and every choice is yours. Only you can rebuild and determine the fate of the Wasteland. Welcome home.",
+  "coverImageId": "co1yc6",
+  "firstReleaseDate": 1447027200,
+  "totalRating": 82.08,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "377160",
+   "379850"
+  ]
+ },
+ {
+  "id": 113,
+  "slug": "assassins-creed-brotherhood",
+  "name": "Assassin's Creed Brotherhood",
+  "summary": "Assassin's Creed Brotherhood is an action-adventure game set in Rome, where Master Assassin Ezio Auditore takes on the Templar Order. Players recruit and command a Brotherhood of Assassins to dismantle the corrupt powers entrenched in the city. The game combines stealth, combat, and leadership as Ezio rallies allies to fight alongside him.\n\nThe game also introduces a multiplayer mode to the series, where players choose from a roster of unique characters with distinct weapons and assassination techniques, competing against each other online.",
+  "coverImageId": "cocdky",
+  "firstReleaseDate": 1289865600,
+  "totalRating": 83.08,
+  "genres": [
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "48190"
+  ]
+ },
+ {
+  "id": 76,
+  "slug": "dragon-age-origins",
+  "name": "Dragon Age: Origins",
+  "summary": "Dragon Age: Origins is a third-person role-playing game described as a spiritual successor to Baldur's Gate and Neverwinter Nights franchises. Players create their own character by customizing gender and appearance as well as choosing a race and class. Combat is in real time with the ability to pause at any moment: tactical options include an editor which allows the player to give the AI detailed instructions on how to behave in every possible situation. Although the main storyline is the same for every character created, the game features six unique prologues, two for each race. Dragon Age: Origins received critical acclaim upon release, with praise mostly directed at its story, setting, characters, music and combat system.",
+  "coverImageId": "co2mvs",
+  "firstReleaseDate": 1257206400,
+  "totalRating": 88.24,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "17450"
+  ]
+ },
+ {
+  "id": 1871,
+  "slug": "the-walking-dead",
+  "name": "The Walking Dead",
+  "summary": "The Walking Dead: Season One (also known as The Walking Dead: The Game) is an episodic interactive drama graphic adventure video game developed and published by Telltale Games. Based on Robert Kirkman's The Walking Dead comic book series, the game consists of five episodes, released between April and November 2012. It is available for Android, iOS, Kindle Fire HDX, Microsoft Windows, Mac OS X, PlayStation 3, PlayStation Vita, Xbox 360, PlayStation 4 and Xbox One. The game is the first of The Walking Dead video game series published by Telltale.",
+  "coverImageId": "co2j1g",
+  "firstReleaseDate": 1335225600,
+  "totalRating": 85.12,
+  "genres": [
+   {
+    "id": 2,
+    "slug": "point-and-click",
+    "name": "Point-and-click"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 46,
+    "slug": "psvita",
+    "name": "PlayStation Vita",
+    "abbreviation": "Vita"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "207610"
+  ]
+ },
+ {
+  "id": 2155,
+  "slug": "dark-souls",
+  "name": "Dark Souls",
+  "summary": "Dark Souls is an action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. Released in September 2011 as a spiritual sequel to Demon's Souls, it is set in a dark, medieval fantasy world. It is renowned for its challenging gameplay, intricate level design, and deep lore. Players control a customizable character known as the Chosen Undead, embarking on a perilous journey to uncover the secrets of the cursed land of Lordran.\n\nDark Souls is known for its punishing difficulty, requiring players to carefully manage combat, stamina, and resources while navigating hostile environments filled with dangerous enemies and formidable bosses. The game features a unique multiplayer component, allowing players to leave messages for others, summon allies for cooperative play, or invade other players' worlds for PvP combat.\n\nThe original release of Dark Souls received critical acclaim for its atmospheric world, innovative mechanics, and rewarding gameplay, solidifying its place as a seminal title in the action RPG genre.",
+  "coverImageId": "co1x78",
+  "firstReleaseDate": 1316649600,
+  "totalRating": 88.62,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 1068,
+  "slug": "super-mario-bros-3",
+  "name": "Super Mario Bros. 3",
+  "summary": "Super Mario Bros. 3, the third entry in the Super Mario Bros. series and Super Mario franchise, sees Mario or Luigi navigate a nonlinear world map containing platforming levels and optional minigames and challenges. The game features more diverse movement options and new items alongside more complex level designs and boss battles.",
+  "coverImageId": "co7ozx",
+  "firstReleaseDate": 593568000,
+  "totalRating": 89.32,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 52,
+    "slug": "arcade",
+    "name": "Arcade",
+    "abbreviation": "Arcade"
+   },
+   {
+    "id": 37,
+    "slug": "3ds",
+    "name": "Nintendo 3DS",
+    "abbreviation": "3DS"
+   },
+   {
+    "id": 5,
+    "slug": "wii",
+    "name": "Wii",
+    "abbreviation": "Wii"
+   },
+   {
+    "id": 99,
+    "slug": "famicom",
+    "name": "Family Computer",
+    "abbreviation": "famicom"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   },
+   {
+    "id": 18,
+    "slug": "nes",
+    "name": "Nintendo Entertainment System",
+    "abbreviation": "NES"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 1026,
+  "slug": "the-legend-of-zelda-a-link-to-the-past",
+  "name": "The Legend of Zelda: A Link to the Past",
+  "summary": "Venture back to Hyrule and an age of magic and heroes. The predecessors of Link and Zelda face monsters on the march when a menacing magician takes over the kingdom. Only you can prevent his evil plot from shattering the land of Hyrule.\n\nIn your quest, you'll venture into twisting mazes, dungeons, palaces and shadowy forests. Test your mettle with mighty swords and magical weapons. Or heft a boulder and hurl it at your enemies. If the going gets tough, dive into a river - you can swim to escape! Learn powerful spells, locate magical artifacts and solve the mysteries of the evil magician and the hidden realm of Hyrule.",
+  "coverImageId": "co3vzn",
+  "firstReleaseDate": 690681600,
+  "totalRating": 95.94,
+  "genres": [
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 306,
+    "slug": "satellaview",
+    "name": "Satellaview",
+    "abbreviation": null
+   },
+   {
+    "id": 19,
+    "slug": "snes",
+    "name": "Super Nintendo Entertainment System",
+    "abbreviation": "SNES"
+   },
+   {
+    "id": 5,
+    "slug": "wii",
+    "name": "Wii",
+    "abbreviation": "Wii"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   },
+   {
+    "id": 137,
+    "slug": "new-3ds",
+    "name": "New Nintendo 3DS",
+    "abbreviation": "New 3DS"
+   },
+   {
+    "id": 58,
+    "slug": "sfam",
+    "name": "Super Famicom",
+    "abbreviation": "SFAM"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 375,
+  "slug": "metal-gear-solid",
+  "name": "Metal Gear Solid",
+  "summary": "Metal Gear Solid is a stealth game created by Hideo Kojima which follows the MSX2 video games Metal Gear and Metal Gear 2: Solid Snake. Despite a transition to 3D, Metal Gear Solid's gameplay remains similar to his predecessors. The game utilizes a traditional top-down view and the player must navigate the protagonist Solid Snake through the game's areas without being detected. Detection will set off an alarm which draws armed enemies to his location. Conversations with Snake's allies and cutscenes are used extensively to advance the plot and gain more insight into it. Metal Gear Solid is regarded as one of the greatest and most important video games of all time, and helped popularize the stealth genre and in-engine cinematic cutscenes.",
+  "coverImageId": "cobpak",
+  "firstReleaseDate": 904780800,
+  "totalRating": 85.26,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 24,
+    "slug": "tactical",
+    "name": "Tactical"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 7,
+    "slug": "ps",
+    "name": "PlayStation",
+    "abbreviation": "PS1"
+   },
+   {
+    "id": 38,
+    "slug": "psp",
+    "name": "PlayStation Portable",
+    "abbreviation": "PSP"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 974,
+  "slug": "resident-evil-4",
+  "name": "Resident Evil 4",
+  "summary": "Resident Evil 4 is the sixth installment in the Resident Evil series and is often noted for its departure from the fixed camera angles of earlier titles. It introduced an over-the-shoulder third-person perspective, faster-paced gunplay, and more dynamic controls. The game features larger, more open environments and a new AI system that enables enemies to coordinate attacks and attempt to corner the player. Enemies exhibit more human-like behavior, such as climbing ladders, opening doors, and using weapons.",
+  "coverImageId": "co2wk8",
+  "firstReleaseDate": 1105401600,
+  "totalRating": 84.44,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 21,
+    "slug": "ngc",
+    "name": "Nintendo GameCube",
+    "abbreviation": "NGC"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 1877,
+  "slug": "cyberpunk-2077",
+  "name": "Cyberpunk 2077",
+  "summary": "Cyberpunk 2077 is an open-world action-adventure game set in Night City, a sprawling metropolis driven by power, glamour, and body modification. Players assume the role of V, a mercenary outlaw in pursuit of a unique implant that holds the key to immortality. The game allows extensive customization of cyberware, skills, and playstyle. Choices made throughout the journey influence both the narrative and the world.",
+  "coverImageId": "coaih8",
+  "firstReleaseDate": 1607558400,
+  "totalRating": 79.37,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 170,
+    "slug": "stadia",
+    "name": "Google Stadia",
+    "abbreviation": "Stadia"
+   },
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 508,
+    "slug": "switch-2",
+    "name": "Nintendo Switch 2",
+    "abbreviation": "Switch 2"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "1091500"
+  ]
+ },
+ {
+  "id": 119171,
+  "slug": "baldurs-gate-iii",
+  "name": "Baldur's Gate III",
+  "summary": "An ancient evil has returned to Baldur's Gate, intent on devouring it from the inside out. The fate of Faerun lies in your hands. Alone, you may resist. But together, you can overcome.",
+  "coverImageId": "co670h",
+  "firstReleaseDate": 1691020800,
+  "totalRating": 94.88,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 15,
+    "slug": "strategy",
+    "name": "Strategy"
+   },
+   {
+    "id": 16,
+    "slug": "turn-based-strategy-tbs",
+    "name": "Turn-based strategy (TBS)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 170,
+    "slug": "stadia",
+    "name": "Google Stadia",
+    "abbreviation": "Stadia"
+   },
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   }
+  ],
+  "steamAppIds": [
+   "1086940"
+  ]
+ },
+ {
+  "id": 7342,
+  "slug": "inside",
+  "name": "Inside",
+  "summary": "Inside is a puzzle-platformer developed by Playdead, presented in a 2.5D side-scrolling format with a dark, predominantly monochromatic visual style. The player controls an unnamed boy navigating a dystopian environment, solving environmental puzzles, avoiding hostile guards and creatures, and using a mind-control device to manipulate bodies in order to progress. The game features no dialogue or HUD, relying on visual and audio cues to guide the player through its increasingly surreal and dangerous settings.",
+  "coverImageId": "co2fca",
+  "firstReleaseDate": 1467158400,
+  "totalRating": 89.08,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "304430"
+  ]
+ },
+ {
+  "id": 132,
+  "slug": "warcraft-iii-reign-of-chaos",
+  "name": "Warcraft III: Reign of Chaos",
+  "summary": "Warcraft III: Reign of Chaos is a real-time strategy game set in the high fantasy world of Azeroth. Players control one of four factions, the Human Alliance, Orcish Horde, Night Elves, or Undead Scourge, each with unique units, structures, and hero characters that gain experience and abilities through combat. The single-player campaign follows a sequential narrative across four faction-specific chapters. Multiplayer is supported through Battle.net with ranked matchmaking. The game includes a World Editor that allows players to create custom maps and scenarios, which gave rise to influential community creations including the mod Defense of the Ancients.",
+  "coverImageId": "co1xuq",
+  "firstReleaseDate": 1025654400,
+  "totalRating": 90.66,
+  "genres": [
+   {
+    "id": 11,
+    "slug": "real-time-strategy-rts",
+    "name": "Real Time Strategy (RTS)"
+   },
+   {
+    "id": 15,
+    "slug": "strategy",
+    "name": "Strategy"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 730,
+  "slug": "grand-theft-auto-iii",
+  "name": "Grand Theft Auto III",
+  "summary": "Featuring a fully 3-D living city, a combination of narrative driven and non-linear gameplay and a completely open environment, Grand Theft Auto III represents a huge leap forward in interactive entertainment. For the first time, players are put at the heart of their very own gangster movie, and let loose in a fully-realised 3 dimensional city, in which anything can happen and probably will.\n\nWith a cast of hundreds, 50 plus vehicles, ranging from sports cars to ice cream trucks and from boats to buses, 3 hours of music, including opera, reggae, house, drum and bass, pop and disco, a huge array of street ready weapons and some of the seediest characters in video game history, Grand Theft Auto 3 is a sprawling epic which will show you that sometimes, crime can pay and sometimes it can pay you back. Available now for PlayStation2, Xbox, PC and Macintosh.",
+  "coverImageId": "co2lb8",
+  "firstReleaseDate": 1003708800,
+  "totalRating": 89.67,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 10,
+    "slug": "racing",
+    "name": "Racing"
+   },
+   {
+    "id": 13,
+    "slug": "simulator",
+    "name": "Simulator"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 11,
+    "slug": "xbox",
+    "name": "Xbox",
+    "abbreviation": "XBOX"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 8,
+    "slug": "ps2",
+    "name": "PlayStation 2",
+    "abbreviation": "PS2"
+   }
+  ],
+  "steamAppIds": [
+   "12100"
+  ]
+ },
+ {
+  "id": 1331,
+  "slug": "limbo",
+  "name": "Limbo",
+  "summary": "Limbo is a black and white puzzle-platforming adventure. Players take the role of a young boy traveling through an eerie and treacherous world in an attempt to discover the fate of his sister.",
+  "coverImageId": "co1qrs",
+  "firstReleaseDate": 1279670400,
+  "totalRating": 82.47,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 46,
+    "slug": "psvita",
+    "name": "PlayStation Vita",
+    "abbreviation": "Vita"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "48000"
+  ]
+ },
+ {
+  "id": 126,
+  "slug": "diablo-ii",
+  "name": "Diablo II",
+  "summary": "Like its predecessor, Diablo II is an action role-playing game with dark fantasy and horror themes. The player controls a new hero attempting to stop the destruction unleashed by Diablo's return. The game's 4 acts feature a variety of locations and settings to explore and battle in, as well as an increased cast of characters to play as and interact with. Diablo II had become one of the most popular online games of all time. Major factors that contributed to Diablo II's success include what fans found to be addictive hack-and-slash gameplay and free access to Battle.net.",
+  "coverImageId": "co3gfq",
+  "firstReleaseDate": 962236800,
+  "totalRating": 89.31,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 25,
+    "slug": "hack-and-slash-beat-em-up",
+    "name": "Hack and slash/Beat 'em up"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 11208,
+  "slug": "nier-automata",
+  "name": "NieR:Automata",
+  "summary": "NieR: Automata tells the story of androids 2B, 9S and A2 and their battle to reclaim the machine-driven dystopia overrun by powerful machines.",
+  "coverImageId": "co5pcj",
+  "firstReleaseDate": 1487808000,
+  "totalRating": 87.75,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 25,
+    "slug": "hack-and-slash-beat-em-up",
+    "name": "Hack and slash/Beat 'em up"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "524220"
+  ]
+ },
+ {
+  "id": 59,
+  "slug": "the-elder-scrolls-iv-oblivion",
+  "name": "The Elder Scrolls IV: Oblivion",
+  "summary": "The Elder Scrolls IV: Oblivion, the fourth game in the Elder Scrolls story, is set within the province of Cyrodiil, the heartland and Imperial capital of Tamriel. Emperor Uriel Septim VII is assassinated in flight from his own palace, but just before he dies he passes on to you the mystic Amulet of Kings. The adventure proper begins with the quest to find Uriel's lost and illegitimate son who is the only heir to the throne. In a world where the forces of darkness seek their ultimate dominion over the ranks of man and mer alike, you alone stand between the future of Tamriel and the gates of Oblivion.",
+  "coverImageId": "co8fpz",
+  "firstReleaseDate": 1142812800,
+  "totalRating": 82.84,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "22330"
+  ]
+ },
+ {
+  "id": 559,
+  "slug": "call-of-duty-modern-warfare-2",
+  "name": "Call of Duty: Modern Warfare 2",
+  "summary": "Call of Duty: Modern Warfare 2 is a first-person shooter video game developed by Infinity Ward and published by Activision for the Xbox 360 and PlayStation 3 video game consoles and the Microsoft Windows operating system. Officially announced on February 11, 2009, the game was released worldwide on November 10, 2009. It is the sixth installment of the Call of Duty series and the direct sequel to Call of Duty 4: Modern Warfare, continuing the same storyline, with Call of Duty: Modern Warfare 3 set to end the storyline.",
+  "coverImageId": "co3cwt",
+  "firstReleaseDate": 1257811200,
+  "totalRating": 83.26,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "10180"
+  ]
+ },
+ {
+  "id": 39,
+  "slug": "mafia",
+  "name": "Mafia",
+  "summary": "Mafia is a 3D action crime epic set in the seedy underworld of the 1930's. Rise from the lowly but well-dressed Footsoldier, to an envied and feared Made Man in an era of mob hits, car chases, and bootlegging. Earn a reputation as a tough enforcer, daring getaway driver, and deadly hitman in your quest for respect and power within the Salieri Family.",
+  "coverImageId": "co1qrt",
+  "firstReleaseDate": 1030579200,
+  "totalRating": 74.45,
+  "genres": [
+   {
+    "id": 4,
+    "slug": "fighting",
+    "name": "Fighting"
+   },
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 10,
+    "slug": "racing",
+    "name": "Racing"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 11,
+    "slug": "xbox",
+    "name": "Xbox",
+    "abbreviation": "XBOX"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 8,
+    "slug": "ps2",
+    "name": "PlayStation 2",
+    "abbreviation": "PS2"
+   }
+  ],
+  "steamAppIds": [
+   "40990"
+  ]
+ },
+ {
+  "id": 7344,
+  "slug": "ori-and-the-blind-forest",
+  "name": "Ori and the Blind Forest",
+  "summary": "The forest of Nibel is dying. After a powerful storm sets a series of devastating events in motion, an unlikely hero must journey to find his courage and confront a dark nemesis to save his home. Ori and the Blind Forest tells the tale of a young orphan destined for heroics, through a visually stunning action-platformer crafted by Moon Studios for Xbox One and PC. Featuring hand-painted artwork, meticulously animated character performance, and a fully orchestrated score, Ori and the Blind Forest explores a deeply emotional story about love and sacrifice, and the hope that exists in us all.",
+  "coverImageId": "co1y41",
+  "firstReleaseDate": 1426032000,
+  "totalRating": 87.48,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "261570"
+  ]
+ },
+ {
+  "id": 5503,
+  "slug": "batman-arkham-knight",
+  "name": "Batman: Arkham Knight",
+  "summary": "Batman: Arkham Knight is an action-adventure game developed by Rocksteady Studios, released in 2015. It is the final installment in the Arkham series. Players control Batman as he faces Scarecrow, who unites Gotham's criminals to destroy the Dark Knight. The mysterious Arkham Knight, a new adversary, aids Scarecrow in his plan.\n\nThe game features open-world exploration, stealth, combat, and puzzle-solving. A key addition is the Batmobile, used for traversal and combat. The story explores Batman’s psychological struggles and the collapse of his alliances as Gotham spirals into chaos.",
+  "coverImageId": "coagib",
+  "firstReleaseDate": 1435017600,
+  "totalRating": 88.33,
+  "genres": [
+   {
+    "id": 25,
+    "slug": "hack-and-slash-beat-em-up",
+    "name": "Hack and slash/Beat 'em up"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "208650"
+  ]
+ },
+ {
+  "id": 1266,
+  "slug": "assassin-s-creed-iii",
+  "name": "Assassin's Creed III",
+  "summary": "Assassin's Creed III is an open-world action-adventure game set primarily in 18th-century Colonial America during the American Revolution. Players control two characters across the story: Haytham Kenway, a British Templar operating during the French and Indian War, and his half-Mohawk son Ratonhnhaké:ton (also known as Connor), who becomes an Assassin. Gameplay takes place across Boston, New York City, and a large wilderness frontier, with free-running, stealth, and combat using weapons including tomahawks, muskets, bows, and the series' signature Hidden Blades. The game introduces naval combat through Connor's captaining of a warship, as well as hunting, a homestead economy system, and seasonal weather that affects gameplay. A modern-day framing narrative follows Desmond Miles using the Animus to relive his ancestors' memories.",
+  "coverImageId": "co1xii",
+  "firstReleaseDate": 1351555200,
+  "totalRating": 77.38,
+  "genres": [
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "208480"
+  ]
+ },
+ {
+  "id": 116,
+  "slug": "star-wars-knights-of-the-old-republic",
+  "name": "Star Wars: Knights of the Old Republic",
+  "summary": "Choose Your Path! Set 4,000 years before the Galactic Empire, you are the last hope for the Jedi Order and the Republic - can you master the ways of the Force to become their savior? Or will you fall to the dark side and achieve ultimate power? Hero, villain, peacekeeper, or chaos-bringer... you and your party will determine the fate of the galaxy!\n\nStar Wars: Knights of the Old Republic is a role-playing video game. Players will be able to create their own characters and be able to choose what gender, appearance, class, skills, attributes, and feats they have throughout the game - no two characters will be the same!",
+  "coverImageId": "co1tmz",
+  "firstReleaseDate": 1058227200,
+  "totalRating": 91.95,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 11,
+    "slug": "xbox",
+    "name": "Xbox",
+    "abbreviation": "XBOX"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 39,
+    "slug": "ios",
+    "name": "iOS",
+    "abbreviation": "iOS"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "32370"
+  ]
+ },
+ {
+  "id": 26226,
+  "slug": "celeste",
+  "name": "Celeste",
+  "summary": "Help Madeline survive her inner demons on her journey to the top of Celeste Mountain, in this super-tight platformer from the creators of TowerFall. Brave hundreds of hand-crafted challenges, uncover devious secrets, and piece together the mystery of the mountain.",
+  "coverImageId": "cob9dh",
+  "firstReleaseDate": 1516838400,
+  "totalRating": 89.01,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 170,
+    "slug": "stadia",
+    "name": "Google Stadia",
+    "abbreviation": "Stadia"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "504230"
+  ]
+ },
+ {
+  "id": 512,
+  "slug": "uncharted-3-drake-s-deception",
+  "name": "Uncharted 3: Drake's Deception",
+  "summary": "A search for the fabled \"Atlantis of the Sands\" propels fortune hunter Nathan Drake on a trek into the heart of the Arabian Desert. When the terrible secrets of this lost city are unearthed, Drake's quest descends into a desperate bid for survival that strains the limits of his endurance and forces him to confront his deepest fears.",
+  "coverImageId": "co1tp8",
+  "firstReleaseDate": 1320105600,
+  "totalRating": 88.78,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 76882,
+  "slug": "sekiro-shadows-die-twice",
+  "name": "Sekiro: Shadows Die Twice",
+  "summary": "Sekiro: Shadows Die Twice is an action-adventure game set in a reimagined late 1500s Sengoku-era Japan.\n\nPlayers control Wolf, a shinobi on a mission to rescue his kidnapped lord and seek revenge on his enemies. The game emphasizes precise sword combat, stealth, and mobility, replacing traditional RPG elements with a posture-based dueling system.",
+  "coverImageId": "co2a23",
+  "firstReleaseDate": 1553212800,
+  "totalRating": 89.91,
+  "genres": [
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 170,
+    "slug": "stadia",
+    "name": "Google Stadia",
+    "abbreviation": "Stadia"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "814380"
+  ]
+ },
+ {
+  "id": 3025,
+  "slug": "middle-earth-shadow-of-mordor",
+  "name": "Middle-earth: Shadow of Mordor",
+  "summary": "Middle-earth: Shadow of Mordor is a open world third-person action role-playing video game developed by Monolith Productions and published by Warner Bros. Interactive Entertainment, which takes place in the world of J.R.R. Tolkien's Legendarium.\n\nThe game takes place in the 60-year gap between the events of Tolkien's The Hobbit and The Lord of The Rings. It is a story of revenge, slaughter, and mystery set entirely in Mordor, the Land of Shadows. At its center is Talion, an ordinary man who loses everything, including his mortal life.\n\nThe game is set in a fully open world, and features various role-playing game elements such as experience points and skills. There are various ways the player can complete their main objective. Aside from the main storyline, there are various side quests and random events the player can complete within Mordor.\n\nThe melee system is inspired by that of the Batman Arkham series. Getting into a good fighting rhythm, using both regular attacks and counter-attacks will improve the player's combo multiplier.\n\nA unique feature of Middle-earth: Shadow of Mordor is the Nemesis system. Every enemy in the game has their own name, rank, and memory. These enemies will continue to do their own jobs and tasks even when they're off screen. If the player does not kill an enemy in an encounter, this enemy will remember the player and change their tactics and conversations based on the encounter.",
+  "coverImageId": "co20pd",
+  "firstReleaseDate": 1412035200,
+  "totalRating": 81.69,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 25,
+    "slug": "hack-and-slash-beat-em-up",
+    "name": "Hack and slash/Beat 'em up"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "241930"
+  ]
+ },
+ {
+  "id": 478,
+  "slug": "the-witcher-2-assassins-of-kings",
+  "name": "The Witcher 2: Assassins of Kings",
+  "summary": "This third-person dark fantasy Western RPG and sequel to The Witcher (2007), featuring multiple endings and branching narrative paths, follows the travels of Geralt of Rivia, witcher, who, after being falsely accused of regicide, sets out to clear his name and find the real killer, in a time of political turmoil and the brink of war between the imperialistic Nilfgaardian Empire and the Four Kingdoms.",
+  "coverImageId": "co1wy4",
+  "firstReleaseDate": 1305590400,
+  "totalRating": 85.14,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 1802,
+  "slug": "chrono-trigger",
+  "name": "Chrono Trigger",
+  "summary": "In this turn-based Japanese RPG, young Crono must travel through time through a misfunctioning teleporter to rescue his misfortunate companion and take part in an intricate web of past and present perils. The adventure that ensues soon unveils an evil force set to destroy the world, triggering Crono's race against time to change the course of history and bring about a brighter future.",
+  "coverImageId": "co3plw",
+  "firstReleaseDate": 794880000,
+  "totalRating": 92.29,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 306,
+    "slug": "satellaview",
+    "name": "Satellaview",
+    "abbreviation": null
+   },
+   {
+    "id": 19,
+    "slug": "snes",
+    "name": "Super Nintendo Entertainment System",
+    "abbreviation": "SNES"
+   },
+   {
+    "id": 5,
+    "slug": "wii",
+    "name": "Wii",
+    "abbreviation": "Wii"
+   },
+   {
+    "id": 58,
+    "slug": "sfam",
+    "name": "Super Famicom",
+    "abbreviation": "SFAM"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 7323,
+  "slug": "rise-of-the-tomb-raider",
+  "name": "Rise of the Tomb Raider",
+  "summary": "Rise of the Tomb Raider is a third-person action-adventure game in which players control Lara Croft as she searches for the legendary city of Kitezh and a promise of immortality. Combat involves firearms, stealth, and melee weapons, while semi-open hub areas offer challenge tombs with puzzles, side missions, and resource scavenging for crafting. Players earn experience and unlock skills across three trees focused on combat, hunting, and survival. The game features an Expeditions mode that allows replaying levels with modifiers in place of traditional multiplayer.",
+  "coverImageId": "co1rqa",
+  "firstReleaseDate": 1447113600,
+  "totalRating": 84.13,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 170,
+    "slug": "stadia",
+    "name": "Google Stadia",
+    "abbreviation": "Stadia"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 165,
+    "slug": "psvr",
+    "name": "PlayStation VR",
+    "abbreviation": "PSVR"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "391220"
+  ]
+ },
+ {
+  "id": 545,
+  "slug": "call-of-duty-black-ops",
+  "name": "Call of Duty: Black Ops",
+  "summary": "Call of Duty: Black Ops is the seventh main Call of Duty game and the sequel to Call of Duty: World at War. The game differs from most previous installments, which would involve a usual three-country campaign, while Call of Duty: Black Ops features two playable countries (Russia and the USA) but only has an American campaign. Several new features are also introduced, such as dive-to-prone and the available use of a flashlight on certain weapons. Furthermore, the campaign's playable characters now speak while being controlled by the player.\n\nExtra game included within:\n\n+ Zork (Apple II)",
+  "coverImageId": "co1wkl",
+  "firstReleaseDate": 1289260800,
+  "totalRating": 80.34,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "214630",
+   "42700",
+   "42710"
+  ]
+ },
+ {
+  "id": 1372,
+  "slug": "counter-strike-global-offensive",
+  "name": "Counter-Strike: Global Offensive",
+  "summary": "Counter-Strike: Global Offensive is a team-based multiplayer first-person shooter developed by Valve and Hidden Path Entertainment. Two teams, Terrorists and Counter-Terrorists, compete in objective-based rounds across various game modes including bomb defusal, hostage rescue, and deathmatch. The game features an economy system where players purchase weapons and equipment at the start of each round based on performance in previous rounds. Competitive matchmaking, community servers, and a robust skin trading ecosystem support a large active player base.",
+  "coverImageId": "coc32n",
+  "firstReleaseDate": 1345507200,
+  "totalRating": 81.34,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 24,
+    "slug": "tactical",
+    "name": "Tactical"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "4465480"
+  ]
+ },
+ {
+  "id": 2031,
+  "slug": "wolfenstein-the-new-order",
+  "name": "Wolfenstein: The New Order",
+  "summary": "Wolfenstein: The New Order is an action-adventure shooter game played from a first-person perspective. It is the semi-sequel to 2009's Wolfenstein, however utilizes very little from the game and drops any direct references to veil or supernatural.\n\nTo progress through the story, the player battle enemies throughout levels. The game utilizes a health system in which players' health is divided into separate sections that regenerate; if an entire section is lost, the player must use a health pack to replenish the missing health. In combat, a cover system can be used as assistance against enemies. The player have the ability to lean around, over, and under cover, which can be used as a tactical advantage during shootouts and stealth levels. The game gives the player a wide variety of weapon options—they can be found on the ground, retrieved from dead enemies, or removed from their stationary position and carried around.",
+  "coverImageId": "co21c0",
+  "firstReleaseDate": 1400544000,
+  "totalRating": 79.45,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   }
+  ],
+  "steamAppIds": [
+   "201810"
+  ]
+ },
+ {
+  "id": 2207,
+  "slug": "shadow-of-the-colossus",
+  "name": "Shadow of the Colossus",
+  "summary": "An open-world action/adventure game in which a young wanderer, along with a stolen magical sword and his steed companion, trespasses a cursed land, makes a deal with an ancient being to bring a sacrificial victim back to life, and sets off to fulfill his end of the bargain, which involves tracking down and infiltrating the abodes of sixteen colossi and sacrificing them to achieve his goal.",
+  "coverImageId": "co1ozz",
+  "firstReleaseDate": 1129593600,
+  "totalRating": 88.81,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 8,
+    "slug": "ps2",
+    "name": "PlayStation 2",
+    "abbreviation": "PS2"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 358,
+  "slug": "super-mario-bros",
+  "name": "Super Mario Bros.",
+  "summary": "A side scrolling 2D platformer and first entry in the Super Mario franchise, Super Mario Bros. follows Italian plumber Mario as he treks across many levels of platforming challenges featuring hostile enemies to rescue Princess Peach from the evil king Bowser.",
+  "coverImageId": "co6pib",
+  "firstReleaseDate": 495417600,
+  "totalRating": 83.58,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 51,
+    "slug": "fds",
+    "name": "Family Computer Disk System",
+    "abbreviation": "fds"
+   },
+   {
+    "id": 52,
+    "slug": "arcade",
+    "name": "Arcade",
+    "abbreviation": "Arcade"
+   },
+   {
+    "id": 37,
+    "slug": "3ds",
+    "name": "Nintendo 3DS",
+    "abbreviation": "3DS"
+   },
+   {
+    "id": 5,
+    "slug": "wii",
+    "name": "Wii",
+    "abbreviation": "Wii"
+   },
+   {
+    "id": 99,
+    "slug": "famicom",
+    "name": "Family Computer",
+    "abbreviation": "famicom"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   },
+   {
+    "id": 18,
+    "slug": "nes",
+    "name": "Nintendo Entertainment System",
+    "abbreviation": "NES"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 14362,
+  "slug": "detroit-become-human--1",
+  "name": "Detroit: Become Human",
+  "summary": "Detroit: Become Human is an interactive narrative adventure game developed by Quantic Dream and released in 2018. Set in a near-future Detroit where androids serve humans, the story follows three android protagonists—Kara, Connor, and Markus—who shape the city’s fate through their choices. Gameplay combines exploration, dialogue interactions, and quick-time events, with branching storylines and multiple endings. The narrative explores themes of artificial intelligence, freedom, and morality.",
+  "coverImageId": "cocot9",
+  "firstReleaseDate": 1527206400,
+  "totalRating": 80.0,
+  "genres": [
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   }
+  ],
+  "steamAppIds": [
+   "1222140"
+  ]
+ },
+ {
+  "id": 1077,
+  "slug": "super-mario-galaxy",
+  "name": "Super Mario Galaxy",
+  "summary": "A 3D platformer and first Wii entry in the Super Mario franchise, Super Mario Galaxy sees Mario jump across planets and galaxies with varying items, enemies, geographies and gravity mechanics in order to reach his enemy Bowser, who has attacked the Mushroom Kingdom and hijacked Princess Peach's castle with her inside.",
+  "coverImageId": "co21ro",
+  "firstReleaseDate": 1193875200,
+  "totalRating": 93.76,
+  "genres": [
+   {
+    "id": 8,
+    "slug": "platform",
+    "name": "Platform"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 5,
+    "slug": "wii",
+    "name": "Wii",
+    "abbreviation": "Wii"
+   },
+   {
+    "id": 41,
+    "slug": "wiiu",
+    "name": "Wii U",
+    "abbreviation": "WiiU"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 379,
+  "slug": "metal-gear-solid-3-snake-eater",
+  "name": "Metal Gear Solid 3: Snake Eater",
+  "summary": "Metal Gear Solid 3: Snake Eater is the prequel to the entire Metal Gear series. Most of the series' defining gameplay elements have been carried over and as before, Snake must use stealth and wits rather than brute force to infiltrate enemy zones and eliminate his major adversaries. Unlike the previous games, this installment takes place in a large outdoor jungle. Snake is able to use camouflage, climb trees, hide in tall grass or wear clothes that make him less noticeable.",
+  "coverImageId": "co5ei5",
+  "firstReleaseDate": 1100649600,
+  "totalRating": 89.1,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 24,
+    "slug": "tactical",
+    "name": "Tactical"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 8,
+    "slug": "ps2",
+    "name": "PlayStation 2",
+    "abbreviation": "PS2"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 1384,
+  "slug": "hotline-miami",
+  "name": "Hotline Miami",
+  "summary": "A top-down slasher/shooter with unlockable gameplay-altering masks and weapons, featuring a neon-flavoured electronic aesthetic, in which a hitman receives anonymous calls ordering him to travel to certain residences and crime dens and massacre those within, as he stumbles through unreal visions and inconsistencies without any answers to how, why or who.",
+  "coverImageId": "co1vqp",
+  "firstReleaseDate": 1350950400,
+  "totalRating": 84.59,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   },
+   {
+    "id": 33,
+    "slug": "arcade",
+    "name": "Arcade"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 170,
+    "slug": "stadia",
+    "name": "Google Stadia",
+    "abbreviation": "Stadia"
+   },
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 34,
+    "slug": "android",
+    "name": "Android",
+    "abbreviation": "Android"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 46,
+    "slug": "psvita",
+    "name": "PlayStation Vita",
+    "abbreviation": "Vita"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "219150"
+  ]
+ },
+ {
+  "id": 40,
+  "slug": "mafia-ii",
+  "name": "Mafia II",
+  "summary": "Mafia II is a third-person action-adventure game set in the fictional American city of Empire Bay between 1945 and 1951. Players control Vito Scaletta through a story-driven campaign involving organized crime, navigating an open world on foot or by vehicle. Gameplay combines shooting, driving, and limited melee combat, with a wanted system that escalates law enforcement response based on criminal activity. The game features era-appropriate vehicles, licensed period music across multiple radio stations, and a cover-based combat system.",
+  "coverImageId": "co2n13",
+  "firstReleaseDate": 1282608000,
+  "totalRating": 77.03,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 10,
+    "slug": "racing",
+    "name": "Racing"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "50130"
+  ]
+ },
+ {
+  "id": 230,
+  "slug": "starcraft",
+  "name": "StarCraft",
+  "summary": "StarCraft is a real-time strategy game set in a distant sector of the Milky Way galaxy in the 26th century. Players command one of three species across separate campaigns: the Terrans, resourceful human colonists cut off from Earth; the Zerg, an insectoid swarm that assimilates other species; and the Protoss, a technologically advanced race with powerful psionic abilities. Each species features distinct units, structures, and strategic options. The game includes a story-driven single-player campaign for each faction and competitive multiplayer via Battle.net.",
+  "coverImageId": "co9n6m",
+  "firstReleaseDate": 891302400,
+  "totalRating": 87.87,
+  "genres": [
+   {
+    "id": 11,
+    "slug": "real-time-strategy-rts",
+    "name": "Real Time Strategy (RTS)"
+   },
+   {
+    "id": 15,
+    "slug": "strategy",
+    "name": "Strategy"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 37,
+  "slug": "dead-space",
+  "name": "Dead Space",
+  "summary": "Dead Space is a 2008 science fiction survival horror video game developed by EA Redwood Shores (now Visceral Games) for Microsoft Windows, PlayStation 3 and Xbox 360. The game was released on all platforms through October 2008. The game puts the player in control of an engineer named Isaac Clarke, who battles the Necromorphs, reanimated human corpses, aboard an interstellar mining ship, the USG Ishimura.",
+  "coverImageId": "co2g7w",
+  "firstReleaseDate": 1223942400,
+  "totalRating": 86.92,
+  "genres": [
+   {
+    "id": 5,
+    "slug": "shooter",
+    "name": "Shooter"
+   },
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "1444000",
+   "17470"
+  ]
+ },
+ {
+  "id": 537,
+  "slug": "assassins-creed-revelations",
+  "name": "Assassin's Creed Revelations",
+  "summary": "Assassin's Creed Revelations is a third-person action-adventure stealth game set primarily in Constantinople during the rise of the Ottoman Empire. Players control an aging Ezio Auditore as he searches for five keys to unlock a library built by Altair, while also playing brief flashback sequences as Altair and first-person platforming sections as Desmond Miles. Gameplay retains the series' mix of combat, climbing, and stealth, adding a hookblade for faster traversal and zipline access, a bomb crafting system, and a tower defense minigame. The multiplayer mode from Brotherhood returns with expanded maps, characters, and modes.",
+  "coverImageId": "co1xih",
+  "firstReleaseDate": 1321228800,
+  "totalRating": 79.35,
+  "genres": [
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   }
+  ],
+  "steamAppIds": [
+   "201870"
+  ]
+ },
+ {
+  "id": 11198,
+  "slug": "rocket-league",
+  "name": "Rocket League",
+  "summary": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special “Mutators” that let you change the rules entirely, hockey and basketball-inspired Extra Modes, and more than 500 trillion possible cosmetic customization combinations.",
+  "coverImageId": "cocyri",
+  "firstReleaseDate": 1436140800,
+  "totalRating": 85.1,
+  "genres": [
+   {
+    "id": 10,
+    "slug": "racing",
+    "name": "Racing"
+   },
+   {
+    "id": 14,
+    "slug": "sport",
+    "name": "Sport"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 169,
+    "slug": "series-x-s",
+    "name": "Xbox Series X|S",
+    "abbreviation": "Series X|S"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 3,
+    "slug": "linux",
+    "name": "Linux",
+    "abbreviation": "Linux"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 167,
+    "slug": "ps5",
+    "name": "PlayStation 5",
+    "abbreviation": "PS5"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "252950"
+  ]
+ },
+ {
+  "id": 1262,
+  "slug": "south-park-the-stick-of-truth",
+  "name": "South Park: The Stick of Truth",
+  "summary": "South Park: The Stick of Truth is a role-playing game set in the town of South Park, developed in collaboration with series creators Trey Parker and Matt Stone. Players control a new kid who joins a city-wide live-action role-playing game among the local children, which escalates into a conflict with larger stakes. Combat uses a turn-based system with timed button inputs, and the game features exploration, side quests, and the humor of the animated series.",
+  "coverImageId": "co1v8x",
+  "firstReleaseDate": 1393804800,
+  "totalRating": 82.02,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 15,
+    "slug": "strategy",
+    "name": "Strategy"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 9,
+    "slug": "ps3",
+    "name": "PlayStation 3",
+    "abbreviation": "PS3"
+   },
+   {
+    "id": 48,
+    "slug": "ps4--1",
+    "name": "PlayStation 4",
+    "abbreviation": "PS4"
+   },
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 12,
+    "slug": "xbox360",
+    "name": "Xbox 360",
+    "abbreviation": "X360"
+   },
+   {
+    "id": 49,
+    "slug": "xboxone",
+    "name": "Xbox One",
+    "abbreviation": "XONE"
+   },
+   {
+    "id": 130,
+    "slug": "switch",
+    "name": "Nintendo Switch",
+    "abbreviation": "Switch"
+   }
+  ],
+  "steamAppIds": [
+   "213670"
+  ]
+ },
+ {
+  "id": 481,
+  "slug": "silent-hill-2",
+  "name": "Silent Hill 2",
+  "summary": "The second entry in the Silent Hill franchise, Silent Hill 2 is a narrative-focused third-person psychological survival horror game with emphasis on combat, exploration and puzzle-solving elements which follows James Sunderland, a man who receives a letter, seemingly sent by his three-years-deceased wife Mary, in which he is beckoned to the fog-ridden town of Silent Hill at the same time as numerous other people troubled by their past.",
+  "coverImageId": "co2vyg",
+  "firstReleaseDate": 1001289600,
+  "totalRating": 90.51,
+  "genres": [
+   {
+    "id": 9,
+    "slug": "puzzle",
+    "name": "Puzzle"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 8,
+    "slug": "ps2",
+    "name": "PlayStation 2",
+    "abbreviation": "PS2"
+   }
+  ],
+  "steamAppIds": []
+ },
+ {
+  "id": 26472,
+  "slug": "disco-elysium",
+  "name": "Disco Elysium",
+  "summary": "Disco Elysium is a role-playing game developed and published by ZA/UM. It is set in the fictional city of Revachol, where players assume the role of an amnesic detective investigating a murder. The game emphasizes dialogue and skill-based choices, with character attributes represented by internal voices that influence decisions and interactions. Its narrative explores themes of politics, philosophy, and personal identity, and it is known for its unconventional gameplay and deep storytelling.",
+  "coverImageId": "co1sfj",
+  "firstReleaseDate": 1571097600,
+  "totalRating": 90.87,
+  "genres": [
+   {
+    "id": 12,
+    "slug": "role-playing-rpg",
+    "name": "Role-playing (RPG)"
+   },
+   {
+    "id": 31,
+    "slug": "adventure",
+    "name": "Adventure"
+   },
+   {
+    "id": 32,
+    "slug": "indie",
+    "name": "Indie"
+   }
+  ],
+  "platforms": [
+   {
+    "id": 6,
+    "slug": "win",
+    "name": "PC (Microsoft Windows)",
+    "abbreviation": "PC"
+   },
+   {
+    "id": 14,
+    "slug": "mac",
+    "name": "Mac",
+    "abbreviation": "Mac"
+   }
+  ],
+  "steamAppIds": [
+   "632470"
+  ]
+ }
+]

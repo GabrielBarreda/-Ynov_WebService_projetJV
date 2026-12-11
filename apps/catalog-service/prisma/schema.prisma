@@ -1,0 +1,61 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// Les ids viennent d'IGDB : un même jeu garde le même id partout (library, reviews).
+model Game {
+  id               Int          @id
+  slug             String       @unique
+  name             String
+  summary          String?
+  coverImageId     String?      @map("cover_image_id")
+  firstReleaseDate DateTime?    @map("first_release_date")
+  totalRating      Float?       @map("total_rating")
+  genres           Genre[]      @relation("game_genres")
+  platforms        Platform[]   @relation("game_platforms")
+  externalIds      ExternalId[]
+
+  @@map("games")
+}
+
+model Genre {
+  id    Int    @id
+  slug  String @unique
+  name  String
+  games Game[] @relation("game_genres")
+
+  @@map("genres")
+}
+
+model Platform {
+  id           Int     @id
+  slug         String  @unique
+  name         String
+  abbreviation String?
+  games        Game[]  @relation("game_platforms")
+
+  @@map("platforms")
+}
+
+/// Lien vers les autres plateformes, ex. l'appid Steam d'un jeu.
+model ExternalId {
+  source ExternalSource
+  uid    String
+  gameId Int            @map("game_id")
+  game   Game           @relation(fields: [gameId], references: [id], onDelete: Cascade)
+
+  @@id([source, uid])
+  @@index([gameId])
+  @@map("external_ids")
+}
+
+enum ExternalSource {
+  STEAM
+
+  @@map("external_source")
+}

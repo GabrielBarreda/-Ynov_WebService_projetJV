@@ -1,0 +1,20 @@
+# Infra locale pour le dev. Les apps viendront s'y ajouter.
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: projetjv
+      POSTGRES_PASSWORD: projetjv
+      POSTGRES_DB: catalog
+    ports:
+      - '${POSTGRES_PORT:-5432}:5432'
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  nats:
+    image: nats:2
+    ports:
+      - '${NATS_PORT:-4222}:4222'
+
+volumes:
+  postgres-data:
