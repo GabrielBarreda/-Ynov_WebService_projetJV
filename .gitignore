@@ -1,6 +1,8 @@
 # dépendances et builds
 node_modules/
 dist/
+.next/
+next-env.d.ts
 build/
 coverage/
 *.tsbuildinfo
@@ -20,8 +22,9 @@ coverage/
 # client Prisma généré
 generated/
 
-# skills d'agents IA installés automatiquement par la CLI Prisma
+# skills d'agents IA générés automatiquement par les CLI Prisma et Next
 .claude/
 .agents/
 .windsurf/
 skills-lock.json
+apps/front/AGENTS.md
